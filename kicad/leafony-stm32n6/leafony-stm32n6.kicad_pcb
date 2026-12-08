@@ -11761,7 +11761,7 @@
 			(uuid "3feb6bb3-555e-446f-b484-c390b3fa7a62")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_BGA.3dshapes/WLP-4_0.728x0.728mm_Layout2x2_P0.35mm.step"
+		(model "${KIPRJMOD}/lib/3dmodels/MAX40200ANS+.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11769,7 +11769,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -41192,7 +41192,7 @@
 			(uuid "e1bf9a3a-9531-4bc0-bde0-2cb8a25ea1f6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_BGA.3dshapes/WLP-4_0.728x0.728mm_Layout2x2_P0.35mm.step"
+		(model "${KIPRJMOD}/lib/3dmodels/MAX40200ANS+.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41200,7 +41200,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 0)
 			)
 		)
 	)

@@ -32,7 +32,7 @@ AP05は、STMicroelectronicsのSTM32N6シリーズを採用し、Arm Cortex-M55�
 
 | 表面 | 裏面 |
 | --- | --- |
-| ![AP05 STM32N6 表面の3D表示](kicad/leafony-stm32n6/exported/leafony-stm32n6_top.jpg) | ![AP05 STM32N6 裏面の3D表示](kicad/leafony-stm32n6/exported/leafony-stm32n6_bottom.jpg) |
+| ![AP05 STM32N6 表面の3D表示](output/top.png) | ![AP05 STM32N6 裏面の3D表示](output/bottom.png) |
 
 ## 設計資料
 
@@ -42,7 +42,7 @@ AP05は、STMicroelectronicsのSTM32N6シリーズを採用し、Arm Cortex-M55�
 | 回路図 | [PDF](kicad/leafony-stm32n6/exported/leafony-stm32n6_schematics.pdf) / [KiCad](kicad/leafony-stm32n6/leafony-stm32n6.kicad_sch) |
 | 基板レイアウト | [PDF](kicad/leafony-stm32n6/exported/leafony-stm32n6_layout.pdf) / [KiCad](kicad/leafony-stm32n6/leafony-stm32n6.kicad_pcb) |
 | 部品表（BOM） | [Excel](kicad/leafony-stm32n6/exported/leafony-stm32n6_BOM.xlsx) |
-| 基板3Dモデル | [STEP](kicad/leafony-stm32n6/exported/leafony-stm32n6.step) |
+| 基板3Dモデル | [GLB](output/board.glb) / [STEP](kicad/leafony-stm32n6/exported/leafony-stm32n6.step) |
 | 製造用データ | [Gerber・ドリル・部品位置データ](kicad/leafony-stm32n6/exported/Gerber/) |
 
 ## ディレクトリ構成
