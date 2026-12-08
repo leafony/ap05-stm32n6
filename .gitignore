@@ -1,6 +1,9 @@
 .DS_Store
 
-# Keep the generated PDFs; ignore temporary export files.
+# Keep the published design outputs; ignore temporary export files.
 /output/*
 !/output/schematic.pdf
 !/output/layout.pdf
+!/output/top.png
+!/output/bottom.png
+!/output/board.glb
