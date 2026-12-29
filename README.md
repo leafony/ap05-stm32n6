@@ -83,3 +83,9 @@ Leafony用のシンボルとフットプリントは、プロジェクト内の 
 - [STM32N6シリーズ — STMicroelectronics](https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series.html)
 - [STM32N6シリーズの技術資料](https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series/documentation.html)
 - [STM32CubeN6 — 公式GitHubリポジトリ](https://github.com/STMicroelectronics/STM32CubeN6)
+
+## ライセンス
+
+このリポジトリの設計データ（回路図・レイアウト・製造用データ・3Dモデル・`output/` の出力ファイル）は [CC BY 4.0](LICENSE) で公開しています。`lib/` 内の第三者由来のシンボル・フットプリント・3Dモデルは、それぞれに同梱されたライセンスに従います。
+
+「Leafony」の名称とロゴは商標であり、このライセンスの対象外です。[Leafonyのライセンス・商標表記](https://docs.leafony.com/license/)
